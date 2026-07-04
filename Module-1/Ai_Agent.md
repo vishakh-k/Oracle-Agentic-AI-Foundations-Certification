@@ -6,12 +6,14 @@
 
 **AI Agent**: Thinks and decides next steps dynamically
 
-# --------------------------------------------------
+---
 
 # AI Agent
 
 **AI Agent(LLM Based)** = LLM + Tools + Loop
  
+---
+
 **Goal-Directed**: Works toward objective
 
 **Autonomous**: Decides next steps independently
@@ -20,7 +22,9 @@
 
 **Iterative**: PERCEIVE → REASON → ACT → OBSERVE (loop)
 
+---
 **Key Point**: Wraps LLM in a reasoning-action loop, not just text generation
+---
 
 **Example Loop**: Query → Reason (use tool) → Act (call API) → Observe (get result) → Present answer
 
