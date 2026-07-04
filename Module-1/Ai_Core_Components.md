@@ -60,3 +60,5 @@
 **Safety & Guardrails**: Hard-coded policy rules that override reasoning when needed
 
 **Key Insight**: Orchestration layer is the conductor — decides when to reason, which tool to call, and how results inform next step
+
+---
